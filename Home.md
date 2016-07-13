@@ -1,10 +1,10 @@
-### Rails: instalando e executando! (Linux)
+# **Rails: instalando e executando! (Linux)**
 
 Assim como eu, você já deve ter ouvido falar em Rails, muito provavelmente em Ruby on Rails, e talvez em Ruby. Eu também ouvi falar bastante deste assunto algum tempo atrás e resolvi estudá-lo melhor. Logo de cara encontrei vários problemas para instalar o Ruby e o Rails no linux (Mint/Ubuntu e derivados). Utilizar ‘sudo apt-get’ não funcionava, erros aconteciam ao executar comandos simples, tutoriais não indicavam o caminho completo… enfim, quase desisti.
 
 Como no linux ou é extremamente fácil de instalar, ou então é extremamente difícil, acabei procurando informações de várias fontes, até comprei um livro que prometia ensinar a instalar o Rails, mas que mandava buscar no Google! (é sério) Por fim, acabei encontrando uma solução para o problema. E esse é o objetivo deste post, mostrar como instalar Ruby e Rails no seu Ubuntu (também testei no Mint).
 
-Sobre Ruby e Rails
+## Sobre Ruby e Rails
 
 “Ruby é uma linguagem dinâmica, open source com foco na simplicidade e na produtividade.” [1] Ou seja, com ruby você faz muito com pouco código. Para saber mais sobre Ruby, basta acessar [1] ou então ficar ligado aqui nos próximos post.
 
@@ -12,21 +12,22 @@ Sobre Ruby e Rails
 
 Nos próximos posts eu vou procurar falar um pouco mais sobre a fundamentação do Ruby e do Rails, por hora vamos instalar tudo que precisamos.
 
-Começando antes do começo
+## Começando antes do começo
 
 Antes de instalar o Ruby propriamente dito precisamos pegar alguns pacotes que serão necessários. Por tanto, abra o terminal e faça o procedimento padrão para instalação dos pacotes:
 
-zlib1g
-zlib1g-dev
-build-essential
-openssl
-libssl-dev
-libmysqlclient16-dev
-1
-$>sudo apt-get install zlib1g zlib1g-dev build-essential openssl libssl-dev libmysqlclient16-dev
-Pronto, após baixar todos os pacotes, vamos ao Ruby!
+* zlib1g
+* zlib1g-dev
+* build-essential
+* openssl
+* libssl-dev
+* libmysqlclient16-dev
 
-Instalando o Ruby
+`1 $>sudo apt-get install zlib1g zlib1g-dev build-essential openssl libssl-dev libmysqlclient16-dev
+Pronto, após baixar todos os pacotes, vamos ao Ruby!
+ `
+
+## Instalando o Ruby
 
 Neste passo existem duas opções, uma delas é baixar o ruby do repositório da distribuição Linux, com ‘sudo apt-get install’. A outra é baixar o código fonte, compilar e instalar. Vamos optar pela segunda, pois assim utilizaremos a versão mais recente e evitaremos uma série de problemas. Vocês vão ver o quão difícil é fazer isso😀
 
@@ -54,7 +55,8 @@ Para testar se deu tudo certo, vá no terminal e verifique a versão do ruby, no
 2
 $>ruby -v
 ruby 1.9.2p290 (2011-07-09 revision 32553) [i686-linux]
-Hora das Gems!
+
+## Hora das Gems!
 
 Com o ruby instalado, precisamos instalar o RubyGems. “Rubygems é o serviço de hosting de gem da comunidade Ruby” [5] O Rubygems é como um repositório de gems do Ruby. “Gem é uma aplicação ou biblioteca Ruby empacotada” [6] Ou seja, é como as bibliotecas e APIs de Ruby são utilizadas, como exemplo o Rails. Assim, o Rubygem fornece uma maneira muito fácil de baixar e atualizar as suas Gems.
 
@@ -74,7 +76,8 @@ Depois de instalar, verifique a versão para saber que está tudo ok:
 2
 $>gem -v
 1.8.15
-Agora sim o Rails!
+
+## Agora sim o Rails!
 
 Agora podemos tranquilamente instalar o Rails, basta utilizar o RubyGems! No terminal, execute:
 
@@ -88,7 +91,8 @@ Para testar, verifique a versão (de novo):
 2
 $>rails -v
 Rails 3.2.1
-Tá quase lá!
+
+## Tá quase lá!
 
 O Rails utiliza como banco de dados padrão o SQLite3, por tanto precisamos baixar e instalar mais alguns pacotes, no terminal execute:
 
@@ -124,7 +128,7 @@ $>sudo gem install therubyracer
 ...
 Pronto! Tudo certo. Vamos então botar o servidor no ar?
 
-Executando o Rails!
+## Executando o Rails!
 
 Criar um novo projeto com rails é muito fácil, no terminal vá para o diretório do seu workspace e execute:
 
@@ -150,7 +154,7 @@ Depois disso, ao executar ‘bundle install’ as gems serão instaladas e atual
 
 Após este processo, vamos finalmente botar o servidor pra funcionar! Não, ainda não…
 
-Configurando o BD
+## Configurando o BD
 
 Antes de ligar o servidor, precisamos configurar o seu bd. Caso tenha utilizado o SQLite não precisa fazer nada. No caso o MYSql precisamos dar a senha do banco para a aplicação. Para tanto edite o arquivo app/config/database.yml:
 
@@ -184,7 +188,7 @@ Feito isso vamos criar os bancos de dados. O Rails possui uma ferramente chamada
 $>rake db:create
 Pronto, tudo certo com o banco. Se quiser verifique as databases criadas no seu banco (mysql> show databases;), deve ter ‘app_test’, ‘app_development’ e ‘app_production’.
 
-Agora sim! Executando o Rails!
+## Agora sim! Executando o Rails!
 
 Pronto, chega de instalar, configurar, e sei lá mais o que. Pois é, lembre que tudo isso só é feito uma vez, depois você pode criar quantas aplicações quiser. Agora vá na pasta do projeto e execute o servidor!
 
