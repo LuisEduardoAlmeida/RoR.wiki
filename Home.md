@@ -1,4 +1,5 @@
-Rails: instalando e executando! (Linux)
+### Rails: instalando e executando! (Linux)
+
 Assim como eu, você já deve ter ouvido falar em Rails, muito provavelmente em Ruby on Rails, e talvez em Ruby. Eu também ouvi falar bastante deste assunto algum tempo atrás e resolvi estudá-lo melhor. Logo de cara encontrei vários problemas para instalar o Ruby e o Rails no linux (Mint/Ubuntu e derivados). Utilizar ‘sudo apt-get’ não funcionava, erros aconteciam ao executar comandos simples, tutoriais não indicavam o caminho completo… enfim, quase desisti.
 
 Como no linux ou é extremamente fácil de instalar, ou então é extremamente difícil, acabei procurando informações de várias fontes, até comprei um livro que prometia ensinar a instalar o Rails, mas que mandava buscar no Google! (é sério) Por fim, acabei encontrando uma solução para o problema. E esse é o objetivo deste post, mostrar como instalar Ruby e Rails no seu Ubuntu (também testei no Mint).
