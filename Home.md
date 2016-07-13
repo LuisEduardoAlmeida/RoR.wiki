@@ -205,9 +205,15 @@ Se gostou do post compartilhe com seus amigos e colegas, senão, comente o que p
 Referências:
 
 [1] http://www.ruby-lang.org/pt/
+
 [2] http://rubyonrails.com.br/
+
 [3] http://en.wikipedia.org/wiki/Convention_over_configuration
+
 [4] http://en.wikipedia.org/wiki/Don’t_repeat_yourself
+
 [5] http://rubygems.org/
+
 [6] http://docs.rubygems.org/read/chapter/1
+
 [7] http://www.akitaonrails.com/2009/02/16/automatizando-tarefas-com-ruby-e-rake
